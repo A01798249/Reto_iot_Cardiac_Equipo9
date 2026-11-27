@@ -20,7 +20,7 @@ Hardware
 Software y comunicación
 - MQTT / Mosquitto — Comunicación entre el wearable y el servidor.
 - Python - para Querys de la base de datos y gráficas
-- Telegram / Email — Sistema de alertas.
+- Dashboard / Notify — Sistema de alertas.
 
 ## Estructura
 ``` text
