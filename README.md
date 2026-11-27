@@ -15,12 +15,11 @@ Hardware
 - MPU6500 - Medición de movimiento
 - DS18B20 — Medición de temperatura corporal.
 - Sensor/variable de oxigenación corporal — Variable adicional enfocada en monitoreo deportivo y respiratorio.
-- Batería y elementos necesarios para hacer el dispositivo portable.
+- Batería y elementos necesarios para hacer el dispositivo portable así como estabilizador de voltaje (5V)
 
 Software y comunicación
 - MQTT / Mosquitto — Comunicación entre el wearable y el servidor.
-- InfluxDB 2 — Almacenamiento de datos biomédicos.
-- Grafana — Visualización y monitoreo remoto.
+- Python - para Querys de la base de datos y gráficas
 - Telegram / Email — Sistema de alertas.
 
 ## Estructura
@@ -41,7 +40,7 @@ wearable-iot/
 │   ├── database/
 │   └── processing/
 │
-├── grafana/
+├── python/
 │   └── dashboards/
 │
 ├── alerts/
